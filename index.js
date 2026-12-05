@@ -26,7 +26,7 @@ export function getFirst(array) {
  * getLast([true,false,true]); // true
  */
 export function getLast(array) {
-  const T = [];
+  const T = array;
   return T[T.length - 1];
 }
 
